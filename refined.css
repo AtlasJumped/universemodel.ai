@@ -1,0 +1,83 @@
+/* Universe Model, refined layer, Jan 1, 2027 (owner: "more adult, clean and elegant").
+   Loaded after style.css on every page. One serif for headings, one sans for text, ink on white, one blue, hairlines instead of boxes and shadows.
+   No sparkles, no spinning logo, no winking button: the scripts that drew them are no longer loaded. */
+:root{
+  --mist:#F7F7F4;--ice:#F1F3F5;--line:#DEDFDC;--navy:#14202E;--ink:#26303B;--soft:#5A6470;
+  --blue:#1B4B8F;--blue-d:#123766;--sky:#7C93AE;--deep:#14202E;
+  --radius:2px;--shadow:none;--serif:"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif}
+body{font-size:1.0625rem;line-height:1.7}
+.wrap{max-width:1240px}
+
+/* header: still, one line */
+html body .site-head{background:#fff;backdrop-filter:none}
+html body .site-head .wrap{max-width:1400px}
+html body .site-head .brand span,html body .site-head .nav a:not(.cta),html body .site-head .nav .grpbtn{animation:none!important;background-image:none!important;-webkit-text-fill-color:currentColor!important}
+html body .site-head .brand .lg i,html body .site-head .nav .cta,html body .site-head .nav .cta::before{animation:none!important}
+html body .site-head .nav .cta::before,html body .cta-w{display:none}
+html body .brand{font:500 1.3rem/1 var(--serif);letter-spacing:-.01em}
+html body .brand .lg{width:30px;height:30px;background:var(--navy)}
+html body .nav a,html body .nav .grpbtn{color:var(--ink);border-radius:0}
+html body .site-head .nav a:not(.cta):hover,html body .site-head .nav .grpbtn:hover{background:none;color:var(--blue)}
+html body .site-head .nav a[aria-current="page"],html body .site-head .nav .grp.on>.grpbtn{background:none;color:var(--blue);font-weight:600}
+html body .nav .cta{background:none;color:var(--blue)!important;border:1px solid var(--blue);border-radius:2px}
+html body .nav .cta:hover{background:var(--blue);color:#fff!important}
+html body .nav .drop{border-radius:2px;box-shadow:0 12px 32px rgba(20,32,46,.12)}
+
+/* type */
+html body h1,html body h2{font-family:var(--serif);font-weight:400;letter-spacing:-.018em;text-wrap:balance}
+html body h1{font-size:clamp(2.5rem,5.2vw,4.25rem);line-height:1.05}
+html body .page-head h1{font-size:clamp(2.3rem,4.6vw,3.6rem)}
+html body h2{font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1.14}
+html body h3{font-weight:600;letter-spacing:-.01em}
+html body h3.subhead{font-family:var(--serif);font-weight:500;font-size:clamp(1.35rem,2vw,1.6rem)}
+html body .eyebrow,html body .tag,html body .card .tag,html body .hp-lab,html body .hp-cmp .k,html body .nx-k,html body .road .when,html body .mm-t .r.h>div,html body .pgroup h3{font:500 .875rem/1.35 var(--font);letter-spacing:0;text-transform:none;color:var(--soft)}
+html body .eyebrow{margin-bottom:10px}
+
+/* surfaces: paper, hairlines, no boxes inside boxes */
+html body .page-head{background:#fff;border-bottom:1px solid var(--line)}
+html body .card{border:0;border-top:1px solid var(--navy);border-radius:0;box-shadow:none;background:none;padding:18px 0 8px}
+html body .stage,html body .simstage{background:#fff;border-radius:2px}
+html body .road li{border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding-left:56px}
+html body .road li::before{left:0;background:none;border:1px solid var(--navy);color:var(--navy);font-weight:500;line-height:32px}
+html body .road li.now{box-shadow:none;border-color:var(--blue)}
+html body .hp-god,html body .hx-q,html body .ew-q,html body .hp-anchor{border:0;border-top:1px solid var(--navy);border-radius:0;background:none;box-shadow:none;padding:20px 0}
+html body .hp-three span{border-radius:2px;border-color:var(--line);font-weight:500}
+html body .compare .new{background:var(--mist)}
+html body .fig{border:0;border-radius:0;background:none;box-shadow:none}
+html body .fig figcaption{padding:10px 0 0}
+html body .ds .id{background:none;color:var(--blue);padding:0;border-radius:0}
+html body .lvl{border-radius:2px;background:none!important;border:1px solid currentColor;padding:3px 6px;font-weight:500}
+
+/* dark bands: one flat ink colour */
+html body section.navyband,html body .hp-core,html body .nx-go{background:var(--navy)}
+html body .hp-core,html body .nx-go{border-radius:2px;box-shadow:none}
+html body .hp-core .hp-lab,html body .nx-go .nx-k{background:none;padding:0;color:#AEBBC9}
+html body .hp-q{font-family:var(--serif);font-weight:400;font-size:clamp(1.45rem,2.7vw,2.1rem);line-height:1.35}
+html body .nx-go b{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,2.3vw,2rem)}
+html body .nx-go::after{background-color:transparent;border:1px solid #6D7C8C}
+
+/* quotations: type does the work */
+html body .pull{font:400 clamp(1.35rem,2.2vw,1.75rem)/1.4 var(--serif);letter-spacing:-.008em;padding-left:0;max-width:34em}
+html body .note{padding-left:0}
+html body .pull::before,html body .note::before{display:none}
+
+/* controls */
+html body .btn{border-radius:2px;font-weight:500}
+html body .btn.primary{background:var(--navy)}html body .btn.primary:hover{background:var(--blue)}
+html body .site-foot{background:#fff}
+html body .site-foot h4{font:600 .9rem/1.3 var(--font);letter-spacing:0;text-transform:none}
+html body .site-foot a.foot-gold{animation:none;color:var(--blue);font-weight:600;text-shadow:none}
+html body .sec-head{align-items:start}
+/* the name and mark: .brand span rules clip backgrounds to the text, which hid the round mark */
+html body .site-head .brand .lg{background-clip:border-box!important;-webkit-background-clip:border-box!important}
+html body .site-head .wrap{max-width:1440px}
+html body .brand{font-size:1.2rem}
+@media(min-width:1181px){html body .nav a,html body .nav .grpbtn{font-size:.875rem;padding:9px 7px}}
+/* the page's own accents, calmed */
+html body .hp-parts .card{border-top:1px solid var(--navy)!important}
+html body .hp-god .tag{font:500 .875rem/1.35 var(--font)!important;letter-spacing:0!important;text-transform:none!important;color:var(--soft)!important}
+html body .px-t .r>div:nth-child(3){background:var(--mist)}
+html body .px-t .r>div:first-child,html body .mm-t .r>div:first-child{background:none}
+html body .card[style*="background"]{padding:20px 22px}
+html body .nb-fill{border:0;border-radius:0}
+html body .menu{border-radius:2px}

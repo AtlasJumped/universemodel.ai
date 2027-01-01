@@ -10,18 +10,18 @@
   try { history.scrollRestoration = "manual"; } catch (e) {}
   var css = "#hmr-welcome{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:18px;background:rgba(11,27,51,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;transition:opacity .35s ease}" +
     "#hmr-welcome.on{opacity:1}" +
-    "#hmr-welcome .box{background:#fff;color:#0B1B33;max-width:560px;width:100%;border-radius:18px;box-shadow:0 30px 80px rgba(11,27,51,.35);padding:28px 28px 22px;max-height:calc(100vh - 36px);overflow:auto}" +
-    "#hmr-welcome h2{margin:0 0 6px;font-size:1.55rem;line-height:1.2}" +
+    "#hmr-welcome .box{background:#fff;color:#0B1B33;max-width:560px;width:100%;border-radius:2px;box-shadow:0 30px 80px rgba(11,27,51,.35);padding:28px 28px 22px;max-height:calc(100vh - 36px);overflow:auto}" +
+    "#hmr-welcome h2{font-family:Newsreader,Georgia,serif;font-weight:400;margin:0 0 6px;font-size:1.55rem;line-height:1.2}" +
     "#hmr-welcome p{margin:0 0 16px;line-height:1.5}" +
-    "#hmr-welcome .lbl{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#1F5FD6;font-weight:700;margin:16px 0 8px}" +
+    "#hmr-welcome .lbl{font-size:.95rem;color:#14202E;font-weight:600;margin:16px 0 8px}" +
     "#hmr-welcome .opts{display:flex;flex-wrap:wrap;gap:8px}" +
-    "#hmr-welcome .opt{border:1.5px solid #CBD6EA;background:#F5F8FD;color:#0B1B33;border-radius:999px;padding:9px 15px;font:inherit;font-size:.95rem;cursor:pointer;transition:all .15s ease}" +
-    "#hmr-welcome .opt:hover{border-color:#1F5FD6}" +
-    "#hmr-welcome .opt[aria-pressed=true]{background:#1F5FD6;border-color:#1F5FD6;color:#fff}" +
+    "#hmr-welcome .opt{border:1.5px solid #CBD6EA;background:#F5F8FD;color:#0B1B33;border-radius:2px;min-height:44px;padding:9px 15px;font:inherit;font-size:.95rem;cursor:pointer;transition:all .15s ease}" +
+    "#hmr-welcome .opt:hover{border-color:#1B4B8F}" +
+    "#hmr-welcome .opt[aria-pressed=true]{background:#1B4B8F;border-color:#1B4B8F;color:#fff}" +
     "#hmr-welcome input[type=text]{width:100%;box-sizing:border-box;border:1.5px solid #CBD6EA;border-radius:10px;padding:10px 12px;font:inherit}" +
     "#hmr-welcome .row{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:22px;flex-wrap:wrap}" +
     "#hmr-welcome .skip{background:none;border:0;color:#4A5B78;text-decoration:underline;font:inherit;cursor:pointer;padding:8px 0}" +
-    "#hmr-welcome .go{background:#1F5FD6;color:#fff;border:0;border-radius:10px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer}" +
+    "#hmr-welcome .go{background:#1B4B8F;color:#fff;border:0;border-radius:10px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer}" +
     "#hmr-welcome .note{font-size:.8rem;color:#6A7891;margin:14px 0 0}" +
     "@media (prefers-reduced-motion:reduce){#hmr-welcome{transition:none}}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
@@ -45,7 +45,7 @@
       '<div class="lbl"><label for="hmr-welcome-rel">Religion (optional)</label></div>' +
       '<input type="text" id="hmr-welcome-rel" maxlength="80" placeholder="Any, or none" autocomplete="off">' +
       '<div class="lbl"><label for="hmr-welcome-age">Age (optional)</label></div>' +
-      '<input type="text" inputmode="numeric" id="hmr-welcome-age" maxlength="3" placeholder="Leave empty if you like" autocomplete="off" style="max-width:9em">' +
+      '<input type="text" inputmode="numeric" id="hmr-welcome-age" maxlength="3" autocomplete="off" style="max-width:9em">' +
       '<div class="lbl">New ideas</div>' +
       '<p style="margin:0 0 8px">I am generally receptive to new ideas about reality.</p>' +
       '<div class="opts" data-q="open">' +
